@@ -1,14 +1,14 @@
 {
- "name": "बाल बाइबल",
- "short_name": "बाल बाइबल",
+ "name": "हाम्रो बाल बाइबल",
+ "short_name": "हाम्रो बाल बाइबल",
  "lang": "ne",
  "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#e3f2fd",
- "theme_color": "#1565c0",
+ "background_color": "#e6dfbb",
+ "theme_color": "#14286b",
  "icons": [
   {
    "src": "icon-192.png",
@@ -23,7 +23,7 @@
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-maskable.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
