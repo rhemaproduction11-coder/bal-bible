@@ -1,0 +1,8 @@
+DriverID,DisplayName,PackageType,RegistryKeyView,RegistryKeyPath,RegistryKeyName
+3699,Intel(R) Chipset Device Software,2,512,SOFTWARE\\DownloadCenter\\Sub,INF Update Utility(800 Series)
+3697,Intel(R) Management Engine Components,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{1CEAC85D-2590-4760-800F-8DE5E91F3700},DisplayVersion
+3698,Intel(R) Serial IO Driver for Arrow Lake 890,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{72258914-BD01-45A6-A5F3-225070CA96F6},DisplayVersion
+3709,Intel IRST driver for 800 series,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel IRST driver for 800 series
+3708,Intel(R) Dynamic Tuning Technology for 800,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel(R) Dynamic Tuning Technology for 800
+3713,Intel(R) PPM ,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel(R) PPM 
+4723,Intel(R) Platform Performance Package Installer,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{18716E87-D3BA-4ED1-9C19-B6B41943E42B},DisplayVersion

@@ -1,0 +1,8 @@
+DriverID,DisplayName,PackageType,RegistryKeyView,RegistryKeyPath,RegistryKeyName
+647,Intel(R) Chipset Device Software,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{22987D97-5A46-4BD9-B1A5-2FFE44201081},DisplayVersion
+648,Intel(R) Management Engine Components,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{1CEAC85D-2590-4760-800F-8DE5E91F3700},DisplayVersion
+665,Intel(R) Chipset Device Software,2,256,SOFTWARE\\Intel\\InfInst,Version
+667,Intel(R) Management Engine Components,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{1CEAC85D-2590-4760-800F-8DE5E91F3700},DisplayVersion
+669,Intel(R) Serial IO,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{8BB1B6E6-25C3-4B53-A8C4-4EB25E1FD1AB},DisplayVersion
+614,Intel(R) Serial IO,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{8EC4CB19-850D-4BD4-B914-F63DF7DAD67D},DisplayVersion
+3705,Intel(R) Management Engine Components,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{1CEAC85D-2590-4760-800F-8DE5E91F3700},DisplayVersion

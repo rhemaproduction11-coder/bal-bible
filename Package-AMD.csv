@@ -1,0 +1,7 @@
+DriverID,DisplayName,PackageType,RegistryKeyView,RegistryKeyPath,RegistryKeyName
+597,AMD Chipset Driver,2,512,SOFTWARE\\AMD\\AMD_Chipset_IODrivers\\,ProductVersion
+638,AMD Graphic driver,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\AMD Catalyst Install Manager,DisplayVersion
+662,ITE USB Connector driver,2,512,SOFTWARE\\DownloadCenter\\Sub,ITE USB Connector driver
+641,AMD AM4/AM5 FCH RAID driver,2,512,SOFTWARE\\DownloadCenter\\Sub,AMD AM4/AM5 FCH RAID driver
+672,RaidXpert,2,512,SOFTWARE\\DownloadCenter\\Sub,AMD AM4/AM5 FCH RAID Utility
+2689,AMD AM5 Graphic driver,2,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\AMD Catalyst Install Manager,DisplayVersion

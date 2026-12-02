@@ -1,0 +1,51 @@
+DriverID,DisplayName,PackageType,RegistryKeyView,RegistryKeyPath,RegistryKeyName
+378,Norton Internet Security(NIS),1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Norton 360,DisplayVersion
+607,Intel Wireless Bluetooth,2,256,SOFTWARE\\Intel\\Bluetooth,Current Version
+612,Realtek DCH Audio Driver,2,512,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{F132AF7F-7BCA-4EDE-8A7C-958108FE7DBC},DisplayVersion
+627,DTS APO driver,2,512,SOFTWARE\\DownloadCenter\\Sub,DTS APO Driver
+630,Intel WIFI UWD,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel WIFI UWD
+629,Realtek USB Audio Driver,2,512,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{0A46A65D-89AC-464C-8026-3CD44960BD04},DisplayVersion
+640,Realtek Bluetooth Driver,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek Bluetooth Driver
+645,AMD Bluetooth Driver,2,512,SOFTWARE\\DownloadCenter\\Sub,AMD Bluetooth Driver
+654,Realtek Ethernet Controller Driver,2,512,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{8833FFB6-5B0C-4764-81AA-06DFEED9A476},DisplayVersion
+659,Intel IRST driver,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel IRST driver
+661,Dragon,1,512,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{3C8FA4F4-8471-4C60-9002-9B9F78B7B483},DisplayVersion
+670,cfosspeed,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Gigabyte Speed,DisplayVersion
+673,Smart Backup,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{BC1FA5CF-A36F-4C61-9638-09D0B431B006},DisplayVersion
+675,Realtek 8852 Bluetooth driver,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek 8852 Bluetooth driver
+676,RyzenMaster,1,256,SOFTWARE\\AMD\\RyzenMaster,VersionNumber
+677,XTU,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{70DFC7D8-D0C1-40DD-8816-42D4580F51DE},DisplayVersion
+1680,FW Update 5701,4,256,0,VersionNumber
+1681,Dongle FW Update 5702,4,256,0,VersionNumber
+1682,FW Update 5701,4,256,0,VersionNumber
+1683,FW Update 5701,4,256,0,VersionNumber
+1684,FW Update 5701,4,256,0,VersionNumber
+1685,FW Update 5702,4,256,0,VersionNumber
+1686,FW Update 5702,4,256,0,VersionNumber
+1687,FW Update 5701,4,256,0,VersionNumber
+1688,FW Update 5701,4,256,0,VersionNumber
+1689,FW Update 5701,4,256,0,VersionNumber
+1690,FW Update 5701,4,256,0,VersionNumber
+1691,FW Update 5701,4,256,0,VersionNumber
+1692,FW Update 5701,4,256,0,VersionNumber
+1693,FW Update 5702,4,256,0,VersionNumber
+1694,FW Update 5702,4,256,0,VersionNumber
+2683,MediaTek Bluetooth Adapter driver,2,512,SOFTWARE\\DownloadCenter\\Sub,MediaTek Bluetooth Adapter driver
+2685,Intel Wireless Bluetooth,2,256,SOFTWARE\\Intel\\Bluetooth,Current Version
+2690,A.I. Boost,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\AIBoost,DisplayVersion
+2693,Realtek 8851 Bluetooth driver,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek 8851 Bluetooth driver
+3691,Intel(R) Dynamic Tuning Technology,2,512,SOFTWARE\\DownloadCenter\\Sub,Intel(R) Dynamic Tuning Technology
+3702,Realtek 8922 Bluetooth driver,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek 8922 Bluetooth driver
+3710,A.I. Snatch for Intel,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\AISnatch,DisplayVersion
+3711,A.I. Snatch for AMD,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\AISnatch,DisplayVersion
+3714,ITE PD IT8851 driver,2,512,SOFTWARE\\DownloadCenter\\Sub,ITE PD IT8851 driver
+4714,Realtek 8851 Bluetooth driver for AMD,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek 8851 Bluetooth driver for AMD
+4715,MTK ACX driver for LE Audio,2,512,SOFTWARE\\DownloadCenter\\Sub,MTK ACX driver for LE Audio
+4717,MediaTek 6E Bluetooth Adapter driver,2,512,SOFTWARE\\DownloadCenter\\Sub,MediaTek 6E Bluetooth Adapter driver
+4718,Realtek ACX driver for LE Audio,2,512,SOFTWARE\\DownloadCenter\\Sub,Realtek ACX driver for LE Audio
+4719,GBT X3D Mode 2 for AMD,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\GbtAmdOnFlyX3d,DisplayVersion
+4720,DTS APO USB driver,2,512,SOFTWARE\\DownloadCenter\\Sub,DTS APO USB driver
+4721,Tactical Monitor AI,1,256,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{DAFD63D2-8234-4E3B-A382-25C34CFDE5D5},DisplayVersion
+4722,RyzenMaster,1,256,SOFTWARE\\AMD\\RyzenMaster,VersionNumber
+5733,Google Chrome,1,512,SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Google Chrome,DisplayVersion
+5734,WRX90 ASpeed Graphic driver,2,512,SOFTWARE\\DownloadCenter\\Sub,WRX90 ASpeed Graphic driver
